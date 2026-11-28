@@ -272,6 +272,16 @@
                     }
                 ]
             },
+            "devices": [
+                {
+                    "identifiers": {
+                        "is_pointing_device": true,
+                        "product_id": 41,
+                        "vendor_id": 9610
+                    },
+                    "ignore": false
+                }
+            ],
             "name": "Warframe",
             "selected": true,
             "virtual_hid_keyboard": { "keyboard_type_v2": "ansi" }
