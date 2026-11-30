@@ -185,6 +185,7 @@
                 }
             ],
             "name": "Warframe | Mouseless",
+            "selected": true,
             "virtual_hid_keyboard": { "keyboard_type_v2": "ansi" }
         },
         {
@@ -207,15 +208,14 @@
                         ]
                     },
                     {
-                        "description": "Caps Lock → Right Mouse Button",
-                        "enabled": false,
+                        "description": "Caps Lock → Left Shift",
                         "manipulators": [
                             {
                                 "from": {
                                     "key_code": "caps_lock",
                                     "modifiers": { "optional": ["any"] }
                                 },
-                                "to": [{ "pointing_button": "button2" }],
+                                "to": [{ "key_code": "left_shift" }],
                                 "type": "basic"
                             }
                         ]
@@ -233,7 +233,6 @@
                 }
             ],
             "name": "Warframe | Mouse",
-            "selected": true,
             "virtual_hid_keyboard": { "keyboard_type_v2": "ansi" }
         }
     ]
