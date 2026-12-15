@@ -41,6 +41,16 @@ By default, text on a screen must **not** be selectable. Selectable text lets a 
 - Decorative overlays (icons inside inputs, badges over controls) get `pointer-events-none` so they never steal or swallow a click.
 - Opt back in with `select-text` only for content the user plausibly wants to copy — an invoice number, an IBAN, an email address, an error ID. Decide per piece of content, not per screen.
 
+## Frontend Conventions Skill
+
+Before writing or reviewing frontend code, invoke the `frontend-conventions` skill. It routes to the most specific sub-skill — `react` (components, hooks), `react-architecture` (folder structure, layers, module boundaries; loads `react` first), `accessibility` (HTML/JSX).
+
+Precedence: project CLAUDE.md > this file > the skill. Known conflicts, already decided:
+
+- **File layout** — the skill wins: PascalCase component files, camelCase hook files, folder per component, barrel `index.ts` only at layer boundaries. Existing repos with a different layout: follow the repo until a migration is agreed.
+
+Any other conflict between the skill and this file, a project CLAUDE.md, or memory: stop and ask before choosing — do not pick silently.
+
 ## Code Style (Go)
 
 Before writing or reviewing Go, read `~/.claude/references/go-style.md` and follow it. It covers project structure (`/cmd`, `/internal`, `/testdata`), doc comments on exported names, a package doc on every package, when `make` and `new` are justified, and the per-package `errors.go` convention with a worked example.
