@@ -117,6 +117,9 @@ setopt PROMPT_SUBST
 export PROMPT='${COLOR_USR}%n%f ${COLOR_DIR}%2~%f ${COLOR_GIT}$(parse_git_branch)${COLOR_DEF}: '
 
 ############################################
+# Homebrew libarchive is keg-only; vips.pc requires it (govips cgo build)
+export PKG_CONFIG_PATH="/opt/homebrew/opt/libarchive/lib/pkgconfig${PKG_CONFIG_PATH:+:$PKG_CONFIG_PATH}"
+
 ########## SYNTAX HIGHLIGHTING (must be last)
 
 [ -f /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ] && \
